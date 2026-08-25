@@ -1,0 +1,11 @@
+# Segredos — nunca versionar
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# SO / editor
+Thumbs.db
+.vscode/
